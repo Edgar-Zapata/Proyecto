@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tinta & Verso | Librería Online</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+<body>
+        
+<header class="navbar">
+
+    <div class="marca">
+        <h1>Tinta & Verso</h1>
+        <p>LIBRERÍA ONLINE</p>
+    </div>
+
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="login.html">Ingresar</a>
+    </nav>
+
+</header>
+        
+<main class="hero">
+
+    <div class="hero-contenido">
+
+        <h2>
+            Donde cada página<br>
+            cuenta una historia
+        </h2>
+
+        <p>
+            Explora nuestra colección de libros y descubre
+            historias que trascienden el tiempo.
+        </p>
+
+        <div class="hero-botones">
+            <a href="inventario.html" class="btn-inventario">
+                Ver inventario
+            </a>
+
+            <a href="contacto.html" class="btn-contacto">
+                Contacto
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-imagen">
+        <img
+            src="assets/images/biblioteca.png"
+            alt="Biblioteca antigua con estanterías de libros"
+        >
+    </div>
+
+</main>
+    
+    
+<section class="destacados">
+
+    <div class="destacados-encabezado">
+        <h2>Libros destacados</h2>
+        <p>Explora algunos de nuestros libros destacados.</p>
+    </div>
+
+    <div class="libros-grid">
+
+        <!-- Libro 1 -->
+        <article class="libro-card">
+            <img src="assets/images/orgullo-prejuicio.png"
+                 alt="Portada de Orgullo y prejuicio">
+
+            <h3>Orgullo y prejuicio</h3>
+            <p class="autor">Jane Austen</p>
+            <p class="precio">$299 MXN</p>
+
+            <a href="contacto.html?libro=orgullo-y-prejuicio"
+               class="btn-detalles">
+                Ver detalles
+            </a>
+        </article>
+
+        <!-- Libro 2 -->
+        <article class="libro-card">
+            <img src="assets/images/dracula.png"
+                 alt="Portada de Drácula">
+
+            <h3>Drácula</h3>
+            <p class="autor">Bram Stoker</p>
+            <p class="precio">$349 MXN</p>
+
+            <a href="contacto.html?libro=dracula"
+               class="btn-detalles">
+                Ver detalles
+            </a>
+        </article>
+
+        <!-- Libro 3 -->
+        <article class="libro-card">
+            <img src="assets/images/frankenstein.png"
+                 alt="Portada de Frankenstein">
+
+            <h3>Frankenstein</h3>
+            <p class="autor">Mary Shelley</p>
+            <p class="precio">$329 MXN</p>
+
+            <a href="contacto.html?libro=frankenstein"
+               class="btn-detalles">
+                Ver detalles
+            </a>
+        </article>
+
+    </div>
+
+    <div class="destacados-footer">
+        <a href="inventario.html" class="btn-catalogo">
+            Explorar catálogo completo
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>

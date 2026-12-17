@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Iniciar sesión | Tinta & Verso</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Toastify -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+
+    <script type="module" src="js/login.js"></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="marca">
+            <h1>Tinta & Verso</h1>
+            <p>LIBRERÍA ONLINE</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+
+    </header>
+
+    <main class="registro-pagina">
+
+        <section class="registro-tarjeta">
+
+            <div class="registro-encabezado">
+                <h2>Iniciar sesión</h2>
+
+                <p>
+                    Bienvenido de nuevo a Tinta & Verso.
+                    Ingresa tus datos para continuar.
+                </p>
+            </div>
+
+            <form id="form-login">
+
+                <div class="registro-campo">
+                    <label for="login-correo">
+                        Correo electrónico *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="login-correo"
+                        placeholder="ejemplo@correo.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="registro-campo">
+                    <label for="login-password">
+                        Contraseña *
+                    </label>
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        placeholder="Ingresa tu contraseña"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <p class="registro-obligatorios">
+                    * Campos obligatorios
+                </p>
+
+                <button
+                    type="submit"
+                    id="btn-login"
+                    class="btn-registrar">
+                    Iniciar sesión
+                </button>
+
+                <p
+                    id="login-estado"
+                    class="registro-estado"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+            <p class="registro-login">
+                ¿Todavía no tienes cuenta?
+                <a href="registro.html">Regístrate aquí</a>
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

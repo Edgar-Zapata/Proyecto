@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inventario | Tinta & Verso</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/inventario.js" defer></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+
+        <div class="marca">
+            <h1>Tinta & Verso</h1>
+            <p>LIBRERÍA ONLINE</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+
+    </header>
+
+    <!-- Inventario -->
+    <main class="inventario">
+
+        <h2>Nuestro catálogo</h2>
+
+        <p class="inventario-descripcion">
+            Descubre nuestra colección de clásicos,
+            fantasía, misterio y mucho más.
+        </p>
+
+        <!-- Búsqueda y filtros -->
+        <div class="filtros">
+
+            <input
+                type="search"
+                id="busqueda"
+                placeholder="Buscar libros por título o autor..."
+            >
+
+            <select id="categoria">
+                <option value="todos">Todas las categorías</option>
+                <option value="Clasicos">Clásicos</option>
+                <option value="Terror">Terror gótico</option>
+                <option value="Fantasia">Fantasía</option>
+                <option value="Ciencia ficcion">Ciencia ficción</option>
+                <option value="Romance">Romance</option>
+            </select>
+
+        </div>
+
+        <!-- Aquí aparecerán los 20 libros -->
+        <div id="catalogo" class="catalogo-grid">
+            <p>Próximamente aparecerán los libros aquí.</p>
+        </div>
+
+        <p id="mensaje-vacio" hidden>
+            No se encontraron libros.
+        </p>
+
+    </main>
+
+</body>
+</html>

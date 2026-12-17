@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Tinta & Verso</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Notificaciones Toastify -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+    <script src="js/contacto.js" defer></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+
+        <div class="marca">
+            <h1>Tinta & Verso</h1>
+            <p>LIBRERÍA ONLINE</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contacto-pagina">
+
+        <div class="contacto-encabezado">
+            <h2>Contáctanos</h2>
+            <p>
+                ¿Tienes alguna pregunta sobre nuestros libros?
+                Estamos aquí para ayudarte.
+            </p>
+        </div>
+
+        <div class="contacto-contenedor">
+
+            <!-- INFORMACIÓN -->
+            <section class="contacto-informacion">
+
+                <h3>Hablemos de libros</h3>
+
+                <p>
+                    En Tinta & Verso queremos ayudarte
+                    a encontrar tu próxima gran lectura.
+                </p>
+
+                <p>
+                    Completa el formulario y envíanos
+                    tus preguntas, comentarios o consultas.
+                </p>
+
+                <div class="contacto-nota">
+                    <h4>Atención personalizada</h4>
+                    <p>
+                        Puedes consultar la disponibilidad,
+                        características o precio de
+                        cualquiera de nuestros títulos.
+                    </p>
+                </div>
+
+                <a href="inventario.html"
+                   class="contacto-volver">
+                    Explorar catálogo
+                </a>
+
+            </section>
+
+            <!-- FORMULARIO -->
+            <section class="contacto-formulario">
+
+                <h3>Envíanos un mensaje</h3>
+                <p class="campos-obligatorios">
+                    * Campos obligatorios
+                </p>
+
+                <form id="form-contacto">
+
+                    <div class="campo">
+                        <label for="nombre">
+                            Nombre completo *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ingresa tu nombre"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">
+                            Correo electrónico *
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="ejemplo@correo.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="asunto">
+                            Asunto *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="asunto"
+                            name="asunto"
+                            placeholder="Motivo de tu consulta"
+                            required
+                        >
+                    </div>
+
+                    <!-- Aparece si se seleccionó un libro -->
+                    <div id="libro-consulta"
+                         class="libro-consulta"
+                         hidden>
+                        <strong>Libro seleccionado:</strong>
+                        <span id="nombre-libro"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">
+                            Mensaje *
+                        </label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            minlength="10"
+                            placeholder="Escribe tu mensaje aquí..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn-enviar">
+                        Enviar mensaje
+                    </button>
+
+                    <p id="estado-envio"
+                       class="estado-envio"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crear cuenta | Tinta & Verso</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Toastify -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+
+    <script type="module" src="js/registro.js"></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="marca">
+            <h1>Tinta & Verso</h1>
+            <p>LIBRERÍA ONLINE</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+
+    </header>
+
+    <main class="registro-pagina">
+
+        <section class="registro-tarjeta">
+
+            <div class="registro-encabezado">
+                <h2>Crear una cuenta</h2>
+
+                <p>
+                    Únete a Tinta & Verso y comienza
+                    a descubrir nuevas historias.
+                </p>
+            </div>
+
+            <form id="form-registro">
+
+                <div class="registro-campo">
+                    <label for="reg-nombre">
+                        Nombre completo *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="reg-nombre"
+                        name="nombre"
+                        placeholder="Ingresa tu nombre"
+                        autocomplete="name"
+                        minlength="2"
+                        required
+                    >
+                </div>
+
+                <div class="registro-campo">
+                    <label for="reg-correo">
+                        Correo electrónico *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="reg-correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="registro-campo">
+                    <label for="reg-password">
+                        Contraseña *
+                    </label>
+
+                    <input
+                        type="password"
+                        id="reg-password"
+                        name="password"
+                        placeholder="Mínimo 8 caracteres"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <small>
+                        Utiliza al menos 8 caracteres.
+                    </small>
+                </div>
+
+                <div class="registro-campo">
+                    <label for="reg-confirmar">
+                        Confirmar contraseña *
+                    </label>
+
+                    <input
+                        type="password"
+                        id="reg-confirmar"
+                        name="confirmar"
+                        placeholder="Repite tu contraseña"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <p class="registro-obligatorios">
+                    * Campos obligatorios
+                </p>
+
+                <button
+                    type="submit"
+                    id="btn-registrar"
+                    class="btn-registrar">
+                    Crear cuenta
+                </button>
+
+                <p
+                    id="registro-estado"
+                    class="registro-estado"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+            <p class="registro-login">
+                ¿Ya tienes cuenta?
+                <a href="login.html">Inicia sesión</a>
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

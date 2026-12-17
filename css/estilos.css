@@ -1,0 +1,1504 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FAF6EC;
+    color: #34241D;
+}
+
+
+/* Barra de navegación */
+.navbar {
+    width: 100%;
+    min-height: 88px;
+    background-color: #23382E;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 60px;
+    gap: 30px;
+}
+
+/* Nombre de la librería */
+.marca h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #C0A16B;
+    line-height: 1.1;
+}
+
+.marca p {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #F0E4CB;
+    margin-top: 4px;
+}
+
+/* Menú de navegación */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #FAF6EC;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.menu a:hover {
+    color: #C0A16B;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+
+
+/* SECCIÓN DE BIENVENIDA */
+
+.hero {
+    max-width: 1320px;
+    width: calc(100% - 120px);
+    min-height: 360px;
+    margin: 32px auto;
+    padding: 35px 52px;
+
+    background-color: #34241D;
+    border-radius: 12px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 490px;
+    align-items: center;
+    gap: 48px;
+}
+
+/* Texto principal */
+
+.hero-contenido h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.2;
+    color: #F0E4CB;
+    margin-bottom: 20px;
+}
+
+.hero-contenido p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #E0D1BC;
+    max-width: 560px;
+    margin-bottom: 26px;
+}
+
+/* Botones */
+
+.hero-botones {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hero-botones a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn-inventario {
+    background-color: #C0A16B;
+    color: #34241D;
+}
+
+.btn-inventario:hover {
+    background-color: #D6BA86;
+}
+
+.btn-contacto {
+    border: 1px solid #C0A16B;
+    background-color: transparent;
+    color: #F0E4CB;
+}
+
+.btn-contacto:hover {
+    background-color: #C0A16B;
+    color: #34241D;
+}
+
+/* Imagen de biblioteca */
+
+.hero-imagen img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 1000px) {
+    .hero {
+        grid-template-columns: 1fr;
+        width: calc(100% - 40px);
+        padding: 35px;
+        gap: 30px;
+    }
+
+    .hero-imagen img {
+        height: 260px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 24px;
+    }
+
+    .hero-contenido h2 {
+        font-size: 30px;
+    }
+
+    .hero-contenido p {
+        font-size: 16px;
+    }
+}
+
+
+/* LIBROS DESTACADOS */
+
+.destacados {
+    max-width: 1240px;
+    width: calc(100% - 120px);
+    margin: 55px auto 80px;
+}
+
+.destacados-encabezado h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #23382E;
+    margin-bottom: 8px;
+}
+
+.destacados-encabezado p {
+    font-size: 16px;
+    color: #6B6258;
+    margin-bottom: 35px;
+}
+
+/* Distribución de las tarjetas */
+
+.libros-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 250px));
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Diseño de cada tarjeta */
+
+.libro-card {
+    background-color: #FAF6EC;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 355px;
+}
+
+.libro-card img {
+    width: 130px;
+    height: 185px;
+    object-fit: contain;
+    align-self: center;
+    margin-bottom: 18px;
+}
+
+.libro-card h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #34241D;
+    margin-bottom: 8px;
+}
+
+.libro-card .autor {
+    font-size: 14px;
+    color: #6B6258;
+    margin-bottom: 8px;
+}
+
+.libro-card .precio {
+    font-size: 16px;
+    font-weight: 600;
+    color: #23382E;
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+/* Botón Ver detalles */
+
+.btn-detalles {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #738477;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.btn-detalles:hover {
+    background-color: #23382E;
+}
+
+/* Botón catálogo completo */
+
+.destacados-footer {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.btn-catalogo {
+    display: inline-block;
+    background-color: #23382E;
+    color: #F0E4CB;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.btn-catalogo:hover {
+    background-color: #365747;
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 850px) {
+    .libros-grid {
+        grid-template-columns: repeat(2, minmax(0, 250px));
+        justify-content: center;
+    }
+
+    .destacados {
+        width: calc(100% - 40px);
+    }
+}
+
+@media (max-width: 550px) {
+    .libros-grid {
+        grid-template-columns: minmax(0, 300px);
+    }
+
+    .libro-card {
+        width: 100%;
+    }
+}
+
+
+/* ===============================
+   PÁGINA DE INVENTARIO
+================================ */
+
+.inventario {
+    max-width: 1320px;
+    width: calc(100% - 100px);
+    margin: 50px auto 80px;
+}
+
+.inventario h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #23382E;
+    margin-bottom: 8px;
+}
+
+.inventario-descripcion {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #6B6258;
+    margin-bottom: 35px;
+}
+
+/* Buscador y filtro */
+
+.filtros {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.filtros input,
+.filtros select {
+    height: 50px;
+    padding: 0 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8CBB4;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #34241D;
+}
+
+.filtros input {
+    flex: 1;
+    min-width: 0;
+}
+
+.filtros select {
+    width: 300px;
+}
+
+/* Cuadrícula del catálogo */
+
+.catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Adaptación a otras pantallas */
+
+@media (max-width: 1000px) {
+    .catalogo-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .inventario {
+        width: calc(100% - 30px);
+    }
+
+    .catalogo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filtros {
+        flex-direction: column;
+    }
+
+    .filtros select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .catalogo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* TARJETAS DEL INVENTARIO */
+
+.catalogo-grid .libro-card {
+    min-width: 0;
+    min-height: 370px;
+    padding: 15px;
+    background-color: #FAF6EC;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+}
+
+/* Portadas */
+
+.portada-contenedor {
+    width: 100%;
+    height: 195px;
+    margin-bottom: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #92877A;
+    font-size: 14px;
+    text-align: center;
+}
+
+.catalogo-grid .portada-contenedor img {
+    width: 140px;
+    max-width: 100%;
+    height: 190px;
+    object-fit: contain;
+    margin: 0;
+}
+
+/* Títulos y precios */
+
+.catalogo-grid .libro-card h3 {
+    font-size: 17px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.catalogo-grid .libro-card .autor {
+    font-size: 14px;
+    color: #6B6258;
+}
+
+.catalogo-grid .libro-card .precio {
+    margin-top: auto;
+    font-size: 16px;
+    font-weight: bold;
+    color: #23382E;
+}
+
+/* Botones */
+
+.catalogo-grid .btn-detalles {
+    margin-top: 5px;
+}
+
+
+/* ===================================
+   PÁGINA DE CONTACTO
+=================================== */
+
+.contacto-pagina {
+    max-width: 1200px;
+    width: calc(100% - 80px);
+    margin: 55px auto 90px;
+}
+
+/* Encabezado */
+
+.contacto-encabezado {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contacto-encabezado h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #23382E;
+    margin-bottom: 12px;
+}
+
+.contacto-encabezado p {
+    color: #6B6258;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Distribución */
+
+.contacto-contenedor {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* Columna de información */
+
+.contacto-informacion {
+    background-color: #23382E;
+    padding: 45px 40px;
+    border-radius: 10px;
+    color: #F0E4CB;
+}
+
+.contacto-informacion h3 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    color: #C0A16B;
+    margin-bottom: 25px;
+}
+
+.contacto-informacion > p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.contacto-nota {
+    border-top: 1px solid #738477;
+    padding-top: 25px;
+    margin-top: 35px;
+}
+
+.contacto-nota h4 {
+    font-family: Georgia, serif;
+    color: #C0A16B;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.contacto-nota p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.contacto-volver {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 22px;
+    border: 1px solid #C0A16B;
+    border-radius: 5px;
+    color: #F0E4CB;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.contacto-volver:hover {
+    background-color: #344F40;
+}
+
+/* Formulario */
+
+.contacto-formulario {
+    background-color: #F0E4CB;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+    padding: 40px;
+}
+
+.contacto-formulario h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #34241D;
+    margin-bottom: 10px;
+}
+
+.campos-obligatorios {
+    font-size: 13px;
+    color: #796B5C;
+    margin-bottom: 30px;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: #34241D;
+    margin-bottom: 9px;
+}
+
+.campo input,
+.campo textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #D8CBB4;
+    border-radius: 5px;
+    background-color: #FAF6EC;
+    color: #34241D;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.campo textarea {
+    resize: vertical;
+    min-height: 150px;
+    line-height: 1.6;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: 2px solid #738477;
+    outline-offset: 1px;
+}
+
+/* Libro seleccionado */
+
+.libro-consulta {
+    background-color: #E4D8BC;
+    padding: 15px;
+    border-left: 4px solid #23382E;
+    border-radius: 4px;
+    margin-bottom: 22px;
+    color: #34241D;
+    line-height: 1.5;
+}
+
+.libro-consulta[hidden] {
+    display: none;
+}
+
+/* Botón de envío */
+
+.btn-enviar {
+    width: 100%;
+    padding: 15px 20px;
+    background-color: #23382E;
+    border: none;
+    border-radius: 5px;
+    color: #F0E4CB;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: #344F40;
+}
+
+.estado-envio {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #23382E;
+    line-height: 1.5;
+}
+
+.estado-envio:empty {
+    display: none;
+}
+
+/* Adaptación a móvil */
+
+@media (max-width: 850px) {
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .contacto-pagina {
+        width: calc(100% - 30px);
+        margin-top: 35px;
+    }
+
+    .contacto-encabezado h2 {
+        font-size: 30px;
+    }
+
+    .contacto-informacion,
+    .contacto-formulario {
+        padding: 25px;
+    }
+}
+
+/* ===================================
+   REGISTRO DE USUARIOS
+=================================== */
+
+.registro-pagina {
+    min-height: calc(100vh - 88px);
+    padding: 55px 20px 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-color: #FAF6EC;
+}
+
+.registro-tarjeta {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 42px 45px;
+
+    background-color: #F0E4CB;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+
+    box-shadow: 0 6px 24px rgba(52, 36, 29, 0.08);
+}
+
+/* Encabezado */
+
+.registro-encabezado {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.registro-encabezado h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #23382E;
+    margin-bottom: 12px;
+}
+
+.registro-encabezado p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #6B6258;
+}
+
+/* Campos */
+
+.registro-campo {
+    margin-bottom: 22px;
+}
+
+.registro-campo label {
+    display: block;
+    margin-bottom: 9px;
+
+    font-size: 15px;
+    font-weight: bold;
+    color: #34241D;
+}
+
+.registro-campo input {
+    display: block;
+    width: 100%;
+    height: 49px;
+
+    padding: 0 14px;
+
+    background-color: #FAF6EC;
+    border: 1px solid #D8CBB4;
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #34241D;
+}
+
+.registro-campo input:focus {
+    outline: 2px solid #738477;
+    outline-offset: 1px;
+}
+
+.registro-campo small {
+    display: block;
+    margin-top: 7px;
+
+    font-size: 12px;
+    color: #796B5C;
+}
+
+.registro-obligatorios {
+    font-size: 13px;
+    color: #796B5C;
+    margin-bottom: 25px;
+}
+
+/* Botón */
+
+.btn-registrar {
+    width: 100%;
+    padding: 15px 20px;
+
+    background-color: #23382E;
+    border: none;
+    border-radius: 5px;
+
+    color: #F0E4CB;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-registrar:hover {
+    background-color: #344F40;
+}
+
+.btn-registrar:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Mensajes */
+
+.registro-estado {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #23382E;
+}
+
+.registro-estado:empty {
+    display: none;
+}
+
+.registro-login {
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid #D8CBB4;
+
+    text-align: center;
+    font-size: 14px;
+    color: #6B6258;
+}
+
+.registro-login a {
+    color: #23382E;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.registro-login a:hover {
+    text-decoration: underline;
+}
+
+/* Móviles */
+
+@media (max-width: 600px) {
+    .registro-pagina {
+        padding: 30px 15px 60px;
+    }
+
+    .registro-tarjeta {
+        padding: 28px 24px;
+    }
+
+    .registro-encabezado h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* =====================================
+   CARRITO DE COMPRAS
+===================================== */
+
+.carrito-pagina {
+    max-width: 1250px;
+    width: calc(100% - 80px);
+    margin: 55px auto 90px;
+}
+
+.carrito-encabezado {
+    margin-bottom: 35px;
+}
+
+.carrito-encabezado h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #23382E;
+    margin-bottom: 10px;
+}
+
+.carrito-encabezado p {
+    color: #6B6258;
+    font-size: 16px;
+}
+
+.carrito-distribucion {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+/* Productos */
+
+.carrito-productos > h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #34241D;
+    margin-bottom: 20px;
+}
+
+.carrito-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.carrito-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+
+    background: #F0E4CB;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+}
+
+.carrito-portada {
+    width: 105px;
+    height: 145px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    text-align: center;
+    color: #796B5C;
+}
+
+.carrito-portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.carrito-detalles {
+    flex: 1;
+    min-width: 0;
+}
+
+.carrito-detalles h4 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #34241D;
+    margin-bottom: 7px;
+}
+
+.carrito-autor {
+    font-size: 14px;
+    color: #6B6258;
+    margin-bottom: 12px;
+}
+
+.carrito-precio {
+    font-size: 17px;
+    font-weight: bold;
+    color: #23382E;
+    margin-bottom: 15px;
+}
+
+/* Control de cantidades */
+
+.carrito-controles {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.carrito-cantidad {
+    display: flex;
+    align-items: center;
+    border: 1px solid #D8CBB4;
+    border-radius: 5px;
+    overflow: hidden;
+    background: #FAF6EC;
+}
+
+.carrito-cantidad button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    color: #23382E;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.carrito-cantidad button:hover:not(:disabled) {
+    background: #E4D8BC;
+}
+
+.carrito-cantidad button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.carrito-cantidad span {
+    min-width: 35px;
+    text-align: center;
+    font-weight: bold;
+    color: #34241D;
+}
+
+.carrito-eliminar {
+    background: none;
+    border: none;
+    color: #9A423A;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+/* Resumen */
+
+.carrito-resumen {
+    padding: 30px;
+    background: #F0E4CB;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+}
+
+.carrito-resumen h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #34241D;
+    margin-bottom: 30px;
+}
+
+.resumen-fila {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #6B6258;
+}
+
+.resumen-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 25px;
+    border-top: 1px solid #D8CBB4;
+
+    font-size: 20px;
+    color: #23382E;
+}
+
+.resumen-total strong {
+    font-size: 24px;
+}
+
+.btn-finalizar,
+.btn-vaciar {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-finalizar {
+    margin-top: 30px;
+    color: #F0E4CB;
+    background: #23382E;
+    border: 1px solid #23382E;
+}
+
+.btn-vaciar {
+    margin-top: 12px;
+    color: #23382E;
+    background: transparent;
+    border: 1px solid #23382E;
+}
+
+.btn-finalizar:disabled,
+.btn-vaciar:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.enlace-seguir {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #23382E;
+    text-decoration: none;
+}
+
+.carrito-aviso {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 25px;
+    color: #796B5C;
+    text-align: center;
+}
+
+/* Carrito vacío */
+
+.carrito-vacio {
+    padding: 50px 20px;
+    text-align: center;
+    background: #F0E4CB;
+    border-radius: 10px;
+}
+
+.carrito-vacio[hidden] {
+    display: none;
+}
+
+.carrito-vacio h3 {
+    font-family: Georgia, serif;
+    color: #23382E;
+    margin-bottom: 12px;
+}
+
+.carrito-vacio p {
+    color: #6B6258;
+    margin-bottom: 25px;
+}
+
+.btn-seguir-comprando {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #23382E;
+    color: #F0E4CB;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.estado-carrito {
+    margin-top: 25px;
+    text-align: center;
+    color: #23382E;
+    font-size: 15px;
+}
+
+/* Botón para añadir libros desde Inventario */
+
+.catalogo-grid .btn-agregar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px 8px;
+
+    background: #23382E;
+    color: #F0E4CB;
+    border: none;
+    border-radius: 5px;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.catalogo-grid .btn-agregar:hover {
+    background: #344F40;
+}
+
+/* Aviso de producto agregado */
+
+.aviso-carrito {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+
+    background: #23382E;
+    color: #F0E4CB;
+    padding: 15px 22px;
+    border-radius: 6px;
+    box-shadow: 0 5px 20px #0003;
+    max-width: calc(100% - 50px);
+}
+
+/* Responsividad */
+
+@media (max-width: 850px) {
+    .carrito-distribucion {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .carrito-pagina {
+        width: calc(100% - 30px);
+    }
+
+    .carrito-tarjeta {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .carrito-portada {
+        width: 75px;
+        height: 115px;
+    }
+
+    .carrito-detalles h4 {
+        font-size: 17px;
+    }
+
+    .carrito-resumen {
+        padding: 24px;
+    }
+}
+
+/* =====================================
+   SESIÓN DEL USUARIO
+===================================== */
+
+/* Nombre del usuario */
+
+.menu .usuario-sesion {
+    display: inline-block;
+
+    color: #C0A16B;
+    font-size: 14px;
+    font-weight: bold;
+
+    max-width: 180px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Botón cerrar sesión */
+
+.menu .enlace-salir {
+    display: inline-block;
+
+    padding: 10px 15px;
+
+    border: 1px solid #C0A16B;
+    border-radius: 5px;
+
+    color: #F0E4CB;
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: background-color 0.2s;
+}
+
+.menu .enlace-salir:hover {
+    background-color: #344F40;
+    color: #F0E4CB;
+}
+
+/* Adaptación */
+
+@media (max-width: 850px) {
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu .usuario-sesion {
+        max-width: 140px;
+    }
+}
+
+
+/* =====================================
+   AJUSTES FINALES DEL INVENTARIO
+===================================== */
+
+.catalogo-grid .libro-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 425px;
+    padding: 18px;
+}
+
+/* Espacio uniforme para las portadas */
+
+.catalogo-grid .portada-contenedor {
+    width: 100%;
+    height: 205px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.catalogo-grid .portada-contenedor img {
+    width: 160px;
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Alinear títulos y autores */
+
+.catalogo-grid .libro-card h3 {
+    min-height: 44px;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.catalogo-grid .libro-card .autor {
+    min-height: 30px;
+    margin-bottom: 10px;
+}
+
+/* Mantener los precios y botones alineados */
+
+.catalogo-grid .libro-card .precio {
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+.catalogo-grid .libro-card .btn-detalles {
+    align-self: flex-start;
+    margin-bottom: 0;
+}
+
+.catalogo-grid .libro-card .btn-agregar {
+    width: 100%;
+    margin-top: 10px;
+    flex-shrink: 0;
+}
+
+
+/* =====================================
+   AJUSTES FINALES - PÁGINA PRINCIPAL
+===================================== */
+
+/* Distribución de los libros destacados */
+
+.destacados .libros-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 280px));
+    justify-content: center;
+    gap: 38px;
+}
+
+/* Tarjetas */
+
+.destacados .libro-card {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 415px;
+    padding: 22px;
+
+    background-color: #FAF6EC;
+    border: 1px solid #D8CBB4;
+    border-radius: 10px;
+}
+
+/* Portadas */
+
+.destacados .libro-card > img {
+    display: block;
+
+    width: 175px;
+    max-width: 100%;
+    height: 225px;
+
+    object-fit: contain;
+    margin: 0 auto 18px;
+}
+
+/* Títulos */
+
+.destacados .libro-card h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.3;
+
+    min-height: 48px;
+    margin-bottom: 8px;
+}
+
+/* Autores */
+
+.destacados .libro-card .autor {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Precios */
+
+.destacados .libro-card .precio {
+    margin-top: auto;
+    margin-bottom: 14px;
+}
+
+/* Botón Ver detalles */
+
+.destacados .libro-card .btn-detalles {
+    align-self: flex-start;
+}
+
+/* Pantallas medianas */
+
+@media (max-width: 980px) {
+    .destacados .libros-grid {
+        grid-template-columns: repeat(2, minmax(0, 280px));
+        gap: 25px;
+    }
+}
+
+/* Móviles */
+
+@media (max-width: 650px) {
+    .destacados {
+        width: calc(100% - 30px);
+    }
+
+    .destacados .libros-grid {
+        grid-template-columns: minmax(0, 320px);
+        justify-content: center;
+    }
+}
+
+/* =====================================
+   CORRECCIONES RESPONSIVE - INVENTARIO
+===================================== */
+
+/* Tabletas: dos libros por fila */
+
+@media (max-width: 900px) {
+
+    .catalogo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+}
+
+/* Celulares: buscador y filtros */
+
+@media (max-width: 700px) {
+
+    .filtros {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .filtros input[type="search"],
+    .filtros select {
+        display: block;
+        width: 100%;
+        height: 48px;
+        min-height: 48px;
+
+        flex: none;
+        padding: 0 14px;
+
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+
+}
+
+/* Celulares pequeños: un libro por fila */
+
+@media (max-width: 450px) {
+
+    .catalogo-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}

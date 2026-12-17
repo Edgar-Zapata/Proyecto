@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mi carrito | Tinta & Verso</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/carrito.js" defer></script>
+    <script src="js/sesion.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="marca">
+            <h1>Tinta & Verso</h1>
+            <p>LIBRERÍA ONLINE</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html">Inventario</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+
+    </header>
+
+    <main class="carrito-pagina">
+
+        <div class="carrito-encabezado">
+            <h2>Mi carrito de compras</h2>
+            <p>
+                Revisa tus libros y administra tu pedido.
+            </p>
+        </div>
+
+        <div class="carrito-distribucion">
+
+            <!-- PRODUCTOS -->
+            <section class="carrito-productos">
+
+                <h3>Mis libros</h3>
+
+                <!-- Productos creados por JavaScript -->
+                <div
+                    id="lista-productos"
+                    class="carrito-lista">
+                </div>
+
+                <!-- Carrito vacío -->
+                <div
+                    id="carrito-vacio"
+                    class="carrito-vacio"
+                    hidden>
+
+                    <h3>Tu carrito está vacío</h3>
+
+                    <p>
+                        Todavía no has agregado ningún libro.
+                    </p>
+
+                    <a
+                        href="inventario.html"
+                        class="btn-seguir-comprando">
+                        Explorar catálogo
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- RESUMEN -->
+            <aside class="carrito-resumen">
+
+                <h3>Resumen del pedido</h3>
+
+                <div class="resumen-fila">
+                    <span>Productos</span>
+                    <span id="cantidad-productos">0</span>
+                </div>
+
+                <div class="resumen-fila">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0 MXN</span>
+                </div>
+
+                <div class="resumen-total">
+                    <span>Total</span>
+                    <strong id="total">$0 MXN</strong>
+                </div>
+
+                <button
+                    type="button"
+                    id="btn-finalizar"
+                    class="btn-finalizar"
+                    disabled>
+                    Finalizar compra
+                </button>
+
+                <button
+                    type="button"
+                    id="btn-vaciar"
+                    class="btn-vaciar"
+                    disabled>
+                    Vaciar carrito
+                </button>
+
+                <a
+                    href="inventario.html"
+                    class="enlace-seguir">
+                    Seguir comprando
+                </a>
+
+                <p class="carrito-aviso">
+                    Esta tienda es una demostración
+                    académica. No se realizan pagos reales.
+                </p>
+
+            </aside>
+
+        </div>
+
+        <p
+            id="estado-carrito"
+            class="estado-carrito"
+            role="status"
+            aria-live="polite">
+        </p>
+
+    </main>
+
+</body>
+</html>

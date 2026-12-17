@@ -1,0 +1,163 @@
+
+[
+  {
+    "id": "orgullo-y-prejuicio",
+    "titulo": "Orgullo y prejuicio",
+    "autor": "Jane Austen",
+    "precio": 299,
+    "categoria": "Romance",
+    "imagen": "assets/images/orgullo-prejuicio.png"
+  },
+  {
+    "id": "dracula",
+    "titulo": "Drácula",
+    "autor": "Bram Stoker",
+    "precio": 349,
+    "categoria": "Terror",
+    "imagen": "assets/images/dracula.png"
+  },
+  {
+    "id": "frankenstein",
+    "titulo": "Frankenstein",
+    "autor": "Mary Shelley",
+    "precio": 329,
+    "categoria": "Terror",
+    "imagen": "assets/images/frankenstein.png"
+  },
+  {
+    "id": "cumbres-borrascosas",
+    "titulo": "Cumbres borrascosas",
+    "autor": "Emily Brontë",
+    "precio": 279,
+    "categoria": "Romance",
+    "imagen": null
+  },
+  {
+    "id": "dorian-gray",
+    "titulo": "El retrato de Dorian Gray",
+    "autor": "Oscar Wilde",
+    "precio": 259,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "metamorfosis",
+    "titulo": "La metamorfosis",
+    "autor": "Franz Kafka",
+    "precio": 199,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "1984",
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "precio": 299,
+    "categoria": "Ciencia ficcion",
+    "imagen": null
+  },
+  {
+    "id": "hobbit",
+    "titulo": "El hobbit",
+    "autor": "J. R. R. Tolkien",
+    "precio": 389,
+    "categoria": "Fantasia",
+    "imagen": null
+  },
+  {
+    "id": "maquina-tiempo",
+    "titulo": "La máquina del tiempo",
+    "autor": "H. G. Wells",
+    "precio": 249,
+    "categoria": "Ciencia ficcion",
+    "imagen": null
+  },
+  {
+    "id": "jane-eyre",
+    "titulo": "Jane Eyre",
+    "autor": "Charlotte Brontë",
+    "precio": 319,
+    "categoria": "Romance",
+    "imagen": null
+  },
+  {
+    "id": "moby-dick",
+    "titulo": "Moby-Dick",
+    "autor": "Herman Melville",
+    "precio": 289,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "fantasma-opera",
+    "titulo": "El fantasma de la ópera",
+    "autor": "Gaston Leroux",
+    "precio": 309,
+    "categoria": "Terror",
+    "imagen": null
+  },
+  {
+    "id": "alicia",
+    "titulo": "Alicia en el país de las maravillas",
+    "autor": "Lewis Carroll",
+    "precio": 269,
+    "categoria": "Fantasia",
+    "imagen": null
+  },
+  {
+    "id": "fahrenheit-451",
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "precio": 279,
+    "categoria": "Ciencia ficcion",
+    "imagen": null
+  },
+  {
+    "id": "crimen-castigo",
+    "titulo": "Crimen y castigo",
+    "autor": "Fiódor Dostoievski",
+    "precio": 359,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "gran-gatsby",
+    "titulo": "El gran Gatsby",
+    "autor": "F. Scott Fitzgerald",
+    "precio": 289,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "vuelta-mundo",
+    "titulo": "La vuelta al mundo en 80 días",
+    "autor": "Julio Verne",
+    "precio": 239,
+    "categoria": "Clasicos",
+    "imagen": null
+  },
+  {
+    "id": "veinte-mil-leguas",
+    "titulo": "Veinte mil leguas de viaje submarino",
+    "autor": "Julio Verne",
+    "precio": 319,
+    "categoria": "Ciencia ficcion",
+    "imagen": null
+  },
+  {
+    "id": "jekyll-hyde",
+    "titulo": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+    "autor": "R. L. Stevenson",
+    "precio": 259,
+    "categoria": "Terror",
+    "imagen": null
+  },
+  {
+    "id": "miserables",
+    "titulo": "Los miserables",
+    "autor": "Victor Hugo",
+    "precio": 349,
+    "categoria": "Clasicos",
+    "imagen": null
+  }
+]
